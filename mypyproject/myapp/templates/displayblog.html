@@ -1,0 +1,18 @@
+<h1>BLOG</h1>
+
+<div>
+    {% for  b in Blog %}
+    <div>
+                <label></label>
+                <h5>{{b.title}}</h5>
+                <p>{{b.description}}</p>
+                
+                <a href="{% url 'home' b.id %}">HOME</a>
+                    
+                
+            </div>
+        
+   
+
+    {% endfor %}
+</div>

@@ -1,0 +1,44 @@
+<style>
+ /* h1 {
+    text-align: center;
+    font-size: 90px;
+    padding: 60px 30px;
+    color: rgba(95, 8, 245, 0.961);
+  }*/
+
+  a {
+    background-color: #1fd273; /* Green */
+    border: none;
+    color: rgb(34, 14, 82);
+    padding: 10px 22px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 20px;
+    border-radius: 12px;
+  }
+
+  .top-right {
+    position: absolute;
+    top: 30px;
+    right: 20;
+    background-color:rgb(47, 0, 255);
+    
+  }
+  h2{
+    font-size: 40px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: rgb(226, 68, 118);
+  }
+  
+ 
+</style>
+
+<div>
+  <!--<a href="{% url 'home' %}">HOME</a>-->
+  <h2>HOME</h2>
+  <!--<label><h1>BLOG</h1></label>-->
+  
+  <br>
+  <button class="top-right" type="submit"><a href="{% url 'post' %}">ADD POST</a></button>
+</div>

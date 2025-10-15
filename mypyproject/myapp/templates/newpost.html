@@ -1,0 +1,80 @@
+<head>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-image: url("  https://neilpatel.com/wp-content/uploads/2017/09/blog-post-image-guide.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+    
+        .form-container {
+            background-color: rgba(199, 50, 149, 0.7);
+            padding: 10px;
+            border-radius: 4px;
+            width: 40%;
+            height: 60%;
+            margin: 100px auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .submit-btn {
+            background-color: #1fd273; /* Green */
+            border: none;
+            color: rgb(34, 14, 82);
+            padding: 10px 22px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 20px;
+            border-radius: 12px;
+        }
+        
+        .active {
+            background-color: #a8d21f; /* Green */
+            border: none;
+            color: rgb(34, 14, 82);
+            padding: 10px 22px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 20px;
+            border-radius: 12px;
+        }
+    </style>
+</head>
+
+<div class="form-container">
+    <form action="adddetailsaction" method="post" style="text-align: center;">
+        {% csrf_token %}
+        <div>
+            <label>Title:</label>
+            <input type="text" name="title" required="please fill here"/>
+        </div>
+
+        <br>
+
+        <div>
+            <label>Description:</label>
+            <textarea name="description" rows="3" cols="30" placeholder="Enter description here" required="please fill here"></textarea>
+        </div>
+
+        <br>
+
+        <div>
+            <a class="submit-btn" href="{% url 'post' %}">
+                <button>Submit</button>
+            </a>
+        </div>
+    </form>
+
+    <div style="text-align: center;">
+        <a class="active" href="{% url 'home' %}">
+            <button>Home</button>
+        </a>
+    </div>
+</div>

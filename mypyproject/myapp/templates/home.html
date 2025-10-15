@@ -1,0 +1,68 @@
+{% include "header.html" %}
+
+<head>
+  <style>
+    body {
+      background-image: url("https://images.pexels.com/photos/262508/pexels-photo-262508.jpeg?auto=compress&cs=tinysrgb&w=1920");
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
+    
+    a {
+      background-color: #4caf8b; 
+      border: none;
+      padding: 10px 22px;
+      text-align: center;
+      text-decoration: none;
+      display: inline-block;
+      font-size: 18px;
+      /*border-radius: 9px;*/
+    }
+    
+    h4 {
+      font-style: italic;
+    }
+    
+    .title {
+      font-size: 38px;
+      font-weight: bold;
+      color: #333; /* Updated text color for better readability */
+      margin-bottom: 5px;
+      text-align: center;
+    }
+    
+    .description {
+      font-size: 24px;
+      color: #555; /* Updated text color for better readability */
+      text-align: center;
+    }
+    
+    .white-box {
+      background-color: rgba(255, 255, 255, 0.7); /* Transparent white background */
+      padding: 10px;
+      border-radius: 5px;
+      width: 60%;
+      margin: 0 auto;
+      border: 1px solid #000; /* Black border */
+      margin-bottom: 10px; /* Adds spacing between the white boxes */
+    }
+    
+    .delete-btn {
+      text-align: right;
+      
+    }
+  </style>
+</head>
+
+<div>
+  {% for b in Blog %}
+  <div class="white-box">
+    <div class="title">{{ b.title }}</div>
+    <div class="description">{{ b.description }}</div>
+  
+    <div class="delete-btn">
+      <button type="submit"><a href="{% url 'blogdelete' b.id %}">DELETE</a></button>
+    </div>
+  </div>
+  {% endfor %}
+</div>
