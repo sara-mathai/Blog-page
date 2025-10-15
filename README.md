@@ -1,4 +1,4 @@
-📝 Django Blog  Application
+📝 DJANGO BLOG APPLICATION
 
 This is a simple Blog Management Web Application built using Django and MySQL.
 The project allows users to create, read, update, and delete (CRUD) blog posts.
